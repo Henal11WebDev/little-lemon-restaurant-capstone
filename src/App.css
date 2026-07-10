@@ -1,38 +1,57 @@
-.App {
-  text-align: center;
+:root {
+  --primary-green: #495E57;
+  --primary-yellow: #F4CE14;
+  --secondary-orange: #EE9972;
+  --dark-charcoal: #333333;
+  --light-gray: #EDEFEE;
+  --card-bg: #FFFFFF;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  margin: 0;
+  font-family: 'Karla', sans-serif;
+  color: var(--dark-charcoal);
+  background-color: #FAFAFA;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
+h1, h2, h3, h4, h5, h6 { margin-top: 0; font-weight: 700; color: var(--primary-green); }
+h1 { font-size: 3.5rem; color: var(--primary-yellow); }
+h2 { font-size: 2rem; font-weight: 400; color: #FFFFFF; }
+h3 { font-size: 2.25rem; }
+p { line-height: 1.6; font-size: 1.05rem; }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
+.main-nav { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 4rem; background-color: white; box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.04); }
+.nav-logo { font-weight: 800; font-size: 1.75rem; color: var(--primary-green); text-transform: uppercase; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links button { background: none; border: none; font-size: 1rem; font-weight: 700; color: var(--primary-green); cursor: pointer; }
 
-.App-link {
-  color: #61dafb;
-}
+.hero-block { background-color: var(--primary-green); color: white; padding: 4rem; display: flex; justify-content: center; }
+.hero-content { max-width: 800px; }
+.reserve-cta { background-color: var(--primary-yellow); border: none; padding: 0.8rem 2rem; font-size: 1.1rem; font-weight: 700; border-radius: 8px; cursor: pointer; }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+.highlights-block { padding: 4rem; max-width: 1200px; margin: 0 auto; }
+.section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.specials-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; }
+.dish-card { background-color: var(--light-gray); border-radius: 16px; padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+.image-placeholder { background-color: #CCD0CF; height: 180px; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.card-meta { display: flex; justify-content: space-between; }
+.price-tag { color: var(--secondary-orange); font-weight: 700; }
+
+.testimonials-block { background-color: var(--primary-green); color: white; padding: 4rem; }
+.reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+.testimonial-card { background-color: white; color: var(--dark-charcoal); padding: 1.5rem; border-radius: 12px; }
+
+.about-block { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; padding: 5rem 4rem; max-width: 1200px; margin: 0 auto; }
+.about-images { display: flex; gap: 1.5rem; }
+.img-frame-placeholder { background-color: #D9D9D9; width: 50%; height: 240px; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+
+.main-content { display: flex; justify-content: center; padding: 4rem 2rem; }
+.res-form { background-color: var(--light-gray); padding: 3rem; border-radius: 16px; width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 1.25rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+.res-form input, .res-form select, .res-form textarea { padding: 0.75rem; border-radius: 8px; border: 1px solid #CCD0CF; font-size: 1rem; }
+.submit-btn { background-color: var(--primary-yellow); border: none; padding: 1rem; font-size: 1.1rem; font-weight: 700; border-radius: 8px; cursor: pointer; }
+
+.main-footer { background-color: var(--dark-charcoal); color: white; padding: 4rem; }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem; max-width: 1200px; margin: 0 auto; }
+.footer-links ul { list-style: none; padding: 0; }
+.copyright { text-align: center; margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid #555; color: #AAA; }
